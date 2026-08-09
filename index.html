@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Illumic's Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * { scroll-behavior: smooth; }
+        
+        body {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding-top: 40px;
+            margin: 0;
+        }
+
+        h1 { font-size: 40px; }
+        h2 { font-size: 30px; color: #60a5fa; }
+        p { font-size: 20px; }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #7c3aed;
+            cursor: pointer;
+            margin: 20px 0;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #7c3aed;
+            transform: scale(1.05);
+        }
+
+        nav {
+            margin: 35px 0 50px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        nav a:hover { color: #60a5fa; }
+
+        section {
+            padding: 60px 20px;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            background: #1f2937;
+            padding: 20px;
+            border-radius: 15px;
+            width: 250px;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        footer {
+            padding: 30px;
+            color: gray;
+            background: #0f172a;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body id="home">
+
+    <!-- Welcome -->
+    <h1>Welcome, 𝕴𝕷𝖀𝕸𝕴𝕮! 👋</h1>
+
+    <!-- My Picture -->
+    <img 
+        src="myphoto.jpg" 
+        alt="My Photo" 
+        class="profile-photo"
+        onclick="alert('This is 𝕴𝕷𝕷𝖀𝕸𝕴𝕮!')"
+    >
+
+    <!-- Introduction -->
+    <p>Welcome to my website. I am learning coding! 💻</p>
+    <p>My goal is to become a professional developer 🚀💻</p>
+
+    <!-- Button -->
+    <button onclick="document.querySelector('h1').innerText='Hello 𝕴𝕷𝖀𝕸𝕴𝕮! 👋 Welcome Back!'">
+        Say Hello
+    </button>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://wa.me/qr/GUG2VNNFPDTXO1" target="_blank">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>My name is 𝕴𝕷𝖀𝕸𝕴𝕮.</p>
+        <p>I am learning HTML, CSS and JavaScript.</p>
+        <p>My goal is to become a professional developer. 💻🚀</p>
+    </section>
+
+    <!-- NEW: Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div>
+            <div class="project-card">
+                <h3>iLLUMiC Portfolio</h3>
+                <p>This website! Built with HTML + CSS + JS</p>
+            </div>
+            <div class="project-card">
+                <h3>Coming Soon</h3>
+                <p>My first JavaScript game</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Footer -->
+    <footer>
+        <p>Made with 💜 by 𝕴𝕷𝕷𝖀𝕸𝕴𝕮 © 2026</p>
+    </footer>
+
+</body>
+</html>
